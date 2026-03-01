@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "69a39e642789df0e149bd91b_3e6a4edd-9906-4d45-8033-e2db5dbe373f",
+  "id": "Page1_data",
+  "unpublishedCollection": {
+    "name": "data",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "todos",
+        "value": "undefined"
+      },
+      {
+        "name": "dummyTodos",
+        "value": "[{\n  title: \"use the imput to add todos\",\n  complete: true\n}, {\n  title: \"hit enter to submin\",\n  complete: true\n}, {\n  title: \"click on todo to mark it done\",\n  complete: true\n}, {\n  title: \"have fun\",\n  complete: true\n}]"
+      }
+    ]
+  }
+}
